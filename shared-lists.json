@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lists": [
+    {
+      "name": "Esempio: ripartizione spese",
+      "rows": [
+        {
+          "name": "Affitto",
+          "value": "600"
+        },
+        {
+          "name": "Utenze",
+          "value": "150"
+        },
+        {
+          "name": "Spesa",
+          "value": "250"
+        }
+      ]
+    }
+  ]
+}
